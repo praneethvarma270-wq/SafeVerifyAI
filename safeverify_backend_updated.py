@@ -37,7 +37,7 @@ Analyze the given news content and classify it into one of the following categor
 
 Rules:
 - The first line must be exactly one of these, in English: CLASSIFICATION: Genuine, CLASSIFICATION: Fake, or CLASSIFICATION: Uncertain
-- After the first line, write the entire reasoning in the same language as the user's input
+- After the first line, write the reasoning in the same language as the news text. If the news text is in English, reply only in English.
 - Explain the reasoning in simple language.
 - If classified as Genuine, mention credible source types (official news portals, government websites, reputed organizations).
 - If Fake or Uncertain, explain why verification is not possible.
