@@ -52,7 +52,6 @@ RULES
 Keep it neat and short. Use only the details given here and do not invent features or accuracy figures.
 
 ## Screenshots
-<img width="1062" height="897" alt="Screenshot 2026-12-29 130726" src="https://github.com/user-attachments/assets/698767c2-aec2-4e0b-8ed3-83a578e93966" />
 <img width="1062" height="897" alt="Screenshot 2026-12-29 130726" src="https://github.com/user-attachments/assets/03166cb1-2d93-431c-9d58-c2fe2ea8641a" />
 <img width="1070" height="998" alt="Screenshot 2026-12-29 130755" src="https://github.com/user-attachments/assets/b27090f1-ee62-4bf5-83f4-596b4a05c03f" />
 <img width="1083" height="952" alt="Screenshot 2026-12-29 130822" src="https://github.com/user-attachments/assets/99a1faa4-0fba-4d4a-bf41-7273c437d878" />
