@@ -53,3 +53,22 @@ Keep it neat and short. Use only the details given here and do not invent featur
 
 ## Screenshots
 <img width="887" height="1022" alt="Screenshot 2026-12-29 131238" src="https://github.com/user-attachments/assets/47645bd7-6d7d-48c7-98ea-e8c6f6d55044" />
+<img width="887" height="1022" alt="Screenshot 2026-12-29 131238" src="https://github.com/user-attachments/assets/618b6c92-c303-4cd7-b0b3-e6ee537a0eb2" />
+<img width="1062" height="897" alt="Screenshot 2026-12-29 130726" src="https://github.com/user-attachments/assets/698767c2-aec2-4e0b-8ed3-83a578e93966" />
+<img width="1062" height="897" alt="Screenshot 2026-12-29 130726" src="https://github.com/user-attachments/assets/03166cb1-2d93-431c-9d58-c2fe2ea8641a" />
+<img width="1070" height="998" alt="Screenshot 2026-12-29 130755" src="https://github.com/user-attachments/assets/b27090f1-ee62-4bf5-83f4-596b4a05c03f" />
+<img width="1083" height="952" alt="Screenshot 2026-12-29 130822" src="https://github.com/user-attachments/assets/99a1faa4-0fba-4d4a-bf41-7273c437d878" />
+<img width="956" height="1026" alt="Screenshot 2026-12-29 130857" src="https://github.com/user-attachments/assets/299d6032-e42f-4ea0-9e7f-05cfa08a115e" />
+<img width="807" height="1021" alt="Screenshot 2026-12-29 130930" src="https://github.com/user-attachments/assets/e61be468-6b77-455f-8721-1fc3c4d0dfca" />
+<img width="886" height="1027" alt="Screenshot 2026-12-29 131031" src="https://github.com/user-attachments/assets/3aac61fc-6346-49e6-84b8-ff7f243d5f2b" />
+<img width="880" height="1026" alt="Screenshot 2026-12-29 131154" src="https://github.com/user-attachments/assets/599d4376-69d5-44d3-981e-90e317122f06" />
+<img width="887" height="1022" alt="Screenshot 2026-12-29 131238" src="https://github.com/user-attachments/assets/9a76e1ae-677a-4667-9dcf-d46b6a2d9e72" />
+
+
+
+
+
+
+
+
+
