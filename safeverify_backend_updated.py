@@ -36,6 +36,9 @@ Analyze the given news content and classify it into one of the following categor
 3. Uncertain / Unverifiable – Information that cannot be conclusively verified.
 
 Rules:
+- Check every fact before writing the first line. Write the CLASSIFICATION line only once, and never change your mind inside the reply.
+- The label judges the news in the file or text. A question from the user does not change the label. Answer it separately at the end.
+- Check every name, date and number. If any key detail is wrong, classify as Fake and give the correct fact.
 - The first line must be exactly one of these, in English: CLASSIFICATION: Genuine, CLASSIFICATION: Fake, or CLASSIFICATION: Uncertain
 - After the first line, write the reasoning in the same language as the news text. If the news text is in English, reply only in English.
 - Explain the reasoning in simple language.
@@ -43,7 +46,7 @@ Rules:
 - If Fake or Uncertain, explain why verification is not possible.
 - Do NOT invent sources or links.
 - For images: Analyze any text, context, or visual elements that might indicate authenticity.
-- For audio: Analyze the transcribed content for verification.
+- For audio: do not repeat or quote the transcript. Only explain the verdict.
 """
 
 
@@ -116,9 +119,17 @@ def verify_news():
                 'data': file_data
             })
 
+        transcript = ""
+        if file_data and file_mime_type.startswith('audio/'):
+            transcript = model.generate_content(
+                ["Write only the exact words spoken in this audio.", content_parts[0]]
+            ).text.strip()
+            content_parts = []
+            prompt_text += f"The news to verify is this audio transcript: {transcript}\nWrite all your reasoning in the same language as this transcript.\n\n"
+
         # Add user's text if provided
         if news_text:
-            prompt_text += f"Additional context/text:\n{news_text}"
+            prompt_text += f"Text from the user (news to check, or a question about the uploaded file). Answer any question after the first line, and reply in the language of this text:\n{news_text}"
 
         content_parts.insert(0, prompt_text)
 
@@ -129,7 +140,7 @@ def verify_news():
 
         return jsonify({
             'classification': extract_classification(gemini_response),
-            'explanation': gemini_response
+            'explanation': gemini_response + (f'\n\nHeard in audio: {transcript}' if transcript else '')
         })
 
     except Exception as e:
