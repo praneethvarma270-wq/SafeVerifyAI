@@ -52,14 +52,3 @@ RULES
 Keep it neat and short. Use only the details given here and do not invent features or accuracy figures.
 
 ## Screenshots
-![Result 1](Screenshot%202026-12-29%20130540.png)
-![Result 2](Screenshot%202026-12-29%20130613.png)
-![Result 3](Screenshot%202026-12-29%20130641.png)
-![Result 4](Screenshot%202026-12-29%20130726.png)
-![Result 5](Screenshot%202026-12-29%20130755.png)
-![Result 6](Screenshot%202026-12-29%20130822.png)
-![Result 7](Screenshot%202026-12-29%20130857.png)
-![Result 8](Screenshot%202026-12-29%20130930.png)
-![Result 9](Screenshot%202026-12-29%20131031.png)
-![Result 10](Screenshot%202026-12-29%20131154.png)
-![Result 11](Screenshot%202026-12-29%20131238.png)
