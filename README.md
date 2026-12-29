@@ -63,6 +63,7 @@ Keep it neat and short. Use only the details given here and do not invent featur
 <img width="886" height="1027" alt="Screenshot 2026-12-29 131031" src="https://github.com/user-attachments/assets/3aac61fc-6346-49e6-84b8-ff7f243d5f2b" />
 <img width="880" height="1026" alt="Screenshot 2026-12-29 131154" src="https://github.com/user-attachments/assets/599d4376-69d5-44d3-981e-90e317122f06" />
 <img width="887" height="1022" alt="Screenshot 2026-12-29 131238" src="https://github.com/user-attachments/assets/9a76e1ae-677a-4667-9dcf-d46b6a2d9e72" />
+<img width="892" height="1012" alt="Screenshot 2026-12-29 190059" src="https://github.com/user-attachments/assets/701cf039-ec44-4ef2-a628-71790eea9c17" />
 
 
 
