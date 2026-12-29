@@ -52,3 +52,4 @@ RULES
 Keep it neat and short. Use only the details given here and do not invent features or accuracy figures.
 
 ## Screenshots
+<img width="887" height="1022" alt="Screenshot 2026-12-29 131238" src="https://github.com/user-attachments/assets/47645bd7-6d7d-48c7-98ea-e8c6f6d55044" />
