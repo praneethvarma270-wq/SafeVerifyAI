@@ -1,55 +1,63 @@
+
 # SafeVerifyAI
 
 A web app that checks news given as text, image or audio. It labels it **Genuine**, **Fake** or **Uncertain** and explains why.
 
-## Built with
-Python, Flask, HTML and the Google Gemini API (`gemini-3.5-flash-lite`)
+## 📌 Overview
 
+Fake news spreads quickly. SafeVerifyAI gives users an AI-based first check before they trust or share something.
 
-## Limitation
-It does not search live news, so it can be wrong, especially about recent events.
-PROJECT DETAILS
-Name: SafeVerifyAI
-Type: Flask web app for AI-assisted news analysis
-Input: text, image or audio
-Output: Genuine, Fake or Uncertain, with an explanation
-Tech: Python, Flask, Google Gemini API, HTML, CSS, python-dotenv
-Author: Praneeth Varma (GitHub: praneethvarma270-wq)
+## 🚀 Key Features
 
-HEADINGS AND WHAT TO EXPLAIN
+- **Text analysis:** checks a news statement or article
+- **Image analysis:** checks news in an uploaded image
+- **Audio analysis:** transcribes the audio, then checks it
+- **Explanation:** shows the reason for the result
 
-📌 Overview
-What the project is, the problem of fake news it addresses, and who can use it.
+## ⚙️ How It Works
 
-🚀 Key Features
-Explain each one: text analysis, image analysis, audio analysis (transcribed first), result with explanation.
+1. You enter or upload the news.
+2. Flask receives it.
+3. Audio is transcribed, if needed.
+4. Gemini analyses it.
+5. The result is shown.
 
-⚙️ How It Works
-Numbered steps: user input → Flask receives it → audio is transcribed if needed → Gemini analyses it → result is shown.
+## 🛠️ Technology Stack
 
-🛠️ Technology Stack
-A table listing each technology and what it is used for in this project.
+| Technology | Used for |
+|---|---|
+| Python, Flask | Backend |
+| Google Gemini API (`gemini-3.5-flash-lite`) | Analysis |
+| HTML, CSS | Web page |
+| python-dotenv | Loading the API key |
 
-💻 Installation and Setup
-Explain each step in one line, with its command:
-1. git clone https://github.com/praneethvarma270-wq/SafeVerifyAI.git
-2. cd SafeVerifyAI
-3. pip install -r requirements.txt
-4. Create a .env file with GEMINI_API_KEY=your_api_key_here
-5. python safeverify_backend_updated.py
-6. Open http://127.0.0.1:5000
+## 💻 Installation and Setup
 
-⚠️ Limitations
-No live news search, answers can be wrong or outdated, accuracy not measured.
+```bash
+git clone https://github.com/praneethvarma270-wq/SafeVerifyAI.git
+cd SafeVerifyAI
+pip install -r requirements.txt
+```
 
-📈 Future Scope
-Trusted news sources, automated tests, better error handling and upload checks.
+Create a `.env` file containing `GEMINI_API_KEY=your_api_key_here`, then run:
 
-👤 Author
-Name and GitHub link.
+```bash
+python safeverify_backend_updated.py
+```
 
-RULES
-Keep it neat and short. Use only the details given here and do not invent features or accuracy figures.
+Open http://127.0.0.1:5000 in your browser.
+
+## ⚠️ Limitations
+
+It does not search live news, so it can be wrong or outdated. Accuracy has not been measured.
+
+## 📈 Future Scope
+
+Trusted news sources, automated tests and better error handling.
+
+## 👤 Author
+
+**Praneeth Varma** · [GitHub](https://github.com/praneethvarma270-wq)
 
 ## Screenshots
 <img width="1073" height="1007" alt="Screenshot 2026-12-29 130540" src="https://github.com/user-attachments/assets/6749b630-d98e-466a-a37f-724ff56700fd" />
